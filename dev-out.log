@@ -1,0 +1,113 @@
+
+> ajk-furniture@1.0.0 dev
+> concurrently "npm run backend" "npm run frontend"
+
+[1] 
+[1] > ajk-furniture@1.0.0 frontend
+[1] > npm run dev --workspace frontend
+[1] 
+[0] 
+[0] > ajk-furniture@1.0.0 backend
+[0] > npm run dev --workspace backend
+[0] 
+[1] 
+[1] > frontend@1.0.0 dev
+[1] > vite --host 0.0.0.0
+[1] 
+[0] 
+[0] > backend@1.0.0 dev
+[0] > nodemon src/index.js
+[0] 
+[0] [33m[nodemon] 3.1.14[39m
+[0] [33m[nodemon] to restart at any time, enter `rs`[39m
+[0] [33m[nodemon] watching path(s): *.*[39m
+[0] [33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[1] [2m12:52:45 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m Re-optimizing dependencies because lockfile has changed
+[1] 
+[1]   [32m[1mVITE[22m v7.3.6[39m  [2mready in [0m[1m910[22m[2m[0m ms[22m
+[1] 
+[1]   [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[1]   [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.56.1:[1m5173[22m/[39m
+[1]   [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.1.125:[1m5173[22m/[39m
+[0] AJK FURNITURE API running on http://localhost:5000
+[0] Database: seeded memory store
+[0] [0mGET /api/products [36m304[0m 5.092 ms - -[0m
+[0] [0mGET /api/categories [36m304[0m 0.975 ms - -[0m
+[0] [0mGET /api/health [32m200[0m 1.221 ms - 49[0m
+[0] [0mPOST /api/orders [32m201[0m 10.603 ms - 1241[0m
+[0] [0mGET /api/orders/my [32m200[0m 4.337 ms - 1244[0m
+[1] [2m12:55:49 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.jsx[22m
+[0] [0mGET /api/products [36m304[0m 1.416 ms - -[0m
+[0] [0mGET /api/categories [36m304[0m 1.644 ms - -[0m
+[0] [0mGET /api/health [32m200[0m 0.746 ms - 49[0m
+[0] [0mGET /api/products [36m304[0m 1.169 ms - -[0m
+[0] [0mGET /api/categories [36m304[0m 0.679 ms - -[0m
+[0] [0mGET /api/products [36m304[0m 0.746 ms - -[0m
+[0] [0mGET /api/categories [36m304[0m 1.045 ms - -[0m
+[0] [0mGET /api/orders/my [36m304[0m 3.497 ms - -[0m
+[0] [0mGET /api/products [36m304[0m 0.799 ms - -[0m
+[0] [0mGET /api/categories [36m304[0m 0.472 ms - -[0m
+[0] [0mGET /api/products [36m304[0m 0.608 ms - -[0m
+[0] [0mGET /api/categories [36m304[0m 0.503 ms - -[0m
+[0] [0mPOST /api/auth/login [32m200[0m 5.615 ms - 347[0m
+[0] [0mGET /api/orders [32m200[0m 3.593 ms - 1574[0m
+[0] [0mGET /api/users [32m200[0m 3.619 ms - 198[0m
+[0] [0mGET /api/orders [36m304[0m 3.211 ms - -[0m
+[0] [0mGET /api/users [36m304[0m 3.895 ms - -[0m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] [32m[nodemon] restarting due to changes...[39m
+[0] [32m[nodemon] starting `node src/index.js`[39m
+[0] AJK FURNITURE API running on http://localhost:5000
+[0] Database: MongoDB

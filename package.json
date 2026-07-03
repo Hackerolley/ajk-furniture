@@ -1,0 +1,20 @@
+{
+  "name": "ajk-furniture",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AJK FURNITURE full-stack furniture shop with admin dashboard.",
+  "scripts": {
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "frontend": "npm run dev --workspace frontend",
+    "backend": "npm run dev --workspace backend",
+    "build": "npm run build --workspace frontend",
+    "start": "npm run start --workspace backend"
+  },
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
